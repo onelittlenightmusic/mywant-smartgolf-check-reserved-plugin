@@ -126,6 +126,19 @@ wantType:
         the course played in `course`, when in `played_at`, else in the words
         read off them by the rules given. A round with no photo has no score
         known.
+    # Answered as data (want-spec returns), for another want to ask — a
+    # google_calendar want asked for 「ゴルフの予約」 finds this one by it and
+    # keeps the calendar to these: one item a reservation, said by when,
+    # where, what to call it and its store's booking page.
+    - name: reservations
+      description: これからのゴルフの予約の一覧を答えられる — いつ・どの店舗・どの打席か
+      returns:
+        from: reservations
+        labels:
+          time: datetime_rfc3339
+          place: store
+          title: "ゴルフ {store} {room}"
+          url: url
 
   state:
     - name: skill_timeout_seconds
