@@ -116,6 +116,7 @@ wantType:
   # fm_capability.go): the data named in reads, handed with the prompt.
   capabilities:
     - name: rounds
+      icon: flag
       description: これまでのラウンドを調べられる — いつ・どこ（店舗）で練習したか、スコアカードの写真のスコア・コース
       reads: [answers, answer_photos]
       prompt: |
@@ -131,6 +132,7 @@ wantType:
     # keeps the calendar to these: one item a reservation, said by when,
     # where, what to call it and its store's booking page.
     - name: reservations
+      icon: calendar-check
       description: これからのゴルフの予約の一覧を答えられる — いつ・どの店舗・どの打席か
       returns:
         from: reservations
