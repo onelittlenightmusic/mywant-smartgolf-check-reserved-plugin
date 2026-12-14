@@ -66,6 +66,11 @@ wantType:
       reservation-urls: '{"北新宿店": "https://smartgolf.stores.jp/reserve/smartgolf_kitashinjuku/3421038/book/course_type"}'
       category-bg-light: "linear-gradient(160deg, #bbf7d0 0%, #dcfce7 100%)"
       category-bg-dark: "linear-gradient(160deg, #166534 0%, #052e16 100%)"
+  # What it says when someone stands on it (see want-type-spec: voice).
+  voice:
+    locale: en
+    lines:
+      - I check your SmartGolf reservations
 
   finalResultField: current_reservation
 
